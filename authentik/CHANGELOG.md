@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.11.0
+
+- Update authentik to 2026.11.0 (automated).
+- Release notes: https://docs.goauthentik.io/releases/2026.11
+
 ## 2026.8.7
 
 - Update authentik to 2026.8.7 (automated).
